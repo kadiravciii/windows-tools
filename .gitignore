@@ -1,0 +1,14 @@
+# --- IDE / OS ---
+.idea/
+.vscode/
+.vs/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Secrets / local data ---
+*.key
+*.pem
+secrets.*
+credentials.*
+Password.txt
